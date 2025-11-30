@@ -1,2 +1,9 @@
 runs/
 venv/
+dataset/
+train/
+test/
+*.pt
+*.onnx
+__pycache__/
+*.pyc
