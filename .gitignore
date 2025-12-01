@@ -7,3 +7,4 @@ test/
 *.onnx
 __pycache__/
 *.pyc
+*.jpg

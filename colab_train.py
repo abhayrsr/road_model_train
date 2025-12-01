@@ -30,10 +30,10 @@ drive.mount('/content/drive')
 
 # Step 5: Configure dataset path
 print("\n📁 Configuring dataset...")
-DATASET_PATH = input("Enter dataset path in Google Drive (e.g., /content/drive/MyDrive/road_model_train/dataset): ").strip()
+DATASET_PATH = input(" /content/drive/MyDrive/dataset): ").strip()
 
 if not DATASET_PATH:
-    DATASET_PATH = '/content/drive/MyDrive/road_model_train/dataset'
+    DATASET_PATH = '/content/drive/MyDrive/dataset'
     print(f"Using default path: {DATASET_PATH}")
 
 # Verify dataset exists

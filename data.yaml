@@ -1,0 +1,6 @@
+path: /content/drive/MyDrive/dataset_berlubang_yolov11_potholes            # Update to your actual path!
+train: train_potholes/images
+val: valid_potholes/images
+
+nc: 1                                                # Number of classes (UPDATE THIS!)
+names: ['pothole']  
